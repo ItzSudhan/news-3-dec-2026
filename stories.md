@@ -77,7 +77,7 @@ Items found but dropped (another day, a single source, or too minor for the spac
 21. **Canada** - PM Mark Carney concedes for the first time that Canada will miss its 2030 target (40-45% below 2005).
     - https://abcnews.com/International/wireStory/carney-concedes-canada-miss-climate-targets-shifts-investment-138634593
     - https://www.cbc.ca/news/politics/carney-canada-climate-targets-9.7446239
-22. **Climate** - Preliminary Copernicus data: November 2026 about 2°C above pre-industrial (official bulletin pending), so "early data" in the image.
+22. **Climate** (inset "~2°C" in the South Pacific, since it has no single place) - Preliminary Copernicus data: November 2026 about 2°C above pre-industrial, which "would make it" the first calendar month on record over 2°C (official bulletin pending), so "early data" and "would be" in the image.
     - https://www.natureworldnews.com/articles/74215/20261203/november-2026-ran-about-2c-above-pre-industrial-levels-preliminary-copernicus-data-show.htm
     - https://www.democracynow.org/2026/12/3/headlines
 23. **NFL** - Chiefs 17, Rams 10 (Thursday Night Football, SoFi Stadium).
@@ -101,7 +101,7 @@ Items found but dropped (another day, a single source, or too minor for the spac
 
 (The bitcoin row in the markets panel repeats hero story 1 and is not counted again.)
 
-Count shown in the image: 27 stories (the Saudi card carries items 3 and 4; the sport line carries items 23 and 24; the markets panel carries items 25-27). Continents: North America, South America, Europe, Africa, Asia, Oceania.
+Count shown in the image: 27 stories (6 lead cards carrying items 1-7, the Saudi card holding both 3 and 4; the climate inset, item 22; 8 map labels, items 8-15; 8 list lines, items 16-21, 23 and 24; the markets panel, items 25-27). Continents: North America, South America, Europe, Africa, Asia, Oceania.
 
 ## Dropped
 

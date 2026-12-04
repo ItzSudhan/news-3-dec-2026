@@ -180,6 +180,23 @@
   <div class="hl">Upper house votes <span style="white-space:nowrap">177–65</span> to enlarge the Lok Sabha; states must ratify</div>
 </div>
 
+<!-- global story: no single place, so an inset in the empty South Pacific -->
+<div class="hero" style="left:8px; top:504px; width:232px; height:144px; flex-direction:column;">
+  <div style="display:flex; gap:6px; align-items:center;">
+    <svg class="vig" viewBox="0 0 80 80" style="flex:0 0 40px; width:40px; height:56px;">
+      <rect x="30" y="4" width="20" height="54" rx="10" fill="#fbf7ee" stroke="#1c1815" stroke-width="3"/>
+      <circle cx="40" cy="64" r="14" fill="#b3221a" stroke="#1c1815" stroke-width="3"/>
+      <rect x="36" y="16" width="8" height="46" fill="#b3221a"/>
+      <path d="M52 14 H60 M52 26 H60 M52 38 H60" stroke="#1c1815" stroke-width="2.5"/>
+    </svg>
+    <div class="txt">
+      <div class="k">CLIMATE · EARLY DATA</div>
+      <div class="big" style="font-size:46px; line-height:42px;">~2°C</div>
+    </div>
+  </div>
+  <div class="hl">November above pre-industrial, which would be a first for any month</div>
+</div>
+
 <!-- ============ MEDIUM LABELS ============ -->
 <div class="lab" style="left:8px; top:258px; width:168px;" data-lon="-77" data-lat="38.9"><i>WASHINGTON</i> Senators grill Nvidia's Huang over alleged spy ties</div>
 <div class="lab" style="left:8px; top:384px; width:172px;" data-lon="-66.9" data-lat="10.5"><i>VENEZUELA</i> Edmundo González flies home after 27 months in exile</div>
@@ -200,8 +217,8 @@
     <div class="item"><i>US</i> Trump signs permitting overhaul; critics call it a rollback</div>
     <div class="item"><i>NEPAL</i> 3,915 missing since August floods declared dead</div>
     <div class="item"><i>CANADA</i> Carney concedes Canada will miss its 2030 climate target</div>
-    <div class="item"><i>CLIMATE</i> November ~2°C above pre-industrial (early data)</div>
-    <div class="item"><i>SPORT</i> NFL: Chiefs 17–10 Rams · EPL: Spurs 1–1 Fulham</div>
+    <div class="item"><i>NFL</i> Chiefs beat Rams 17–10 on Thursday Night Football</div>
+    <div class="item"><i>FOOTBALL</i> Premier League: Tottenham 1–1 Fulham</div>
   </div>
   <div class="mk">
     <h3>MARKETS · THURSDAY CLOSE</h3>
@@ -289,14 +306,14 @@ for (const k in SEAS) el('path', { d: pathOf(SEAS[k]), fill: 'var(--ocean)', str
 el('rect', { x: 0.5, y: TOP, width: 1023, height: MAPBOTTOM - TOP, fill: 'none', stroke: 'var(--ink)', 'stroke-width': 1.5 }, g);
 
 // compass rose and legend in the empty South Pacific
-const rose = el('g', { transform: 'translate(90,586)' });
+const rose = el('g', { transform: 'translate(328,662) scale(0.8)' });
 el('circle', { cx: 0, cy: 0, r: 30, fill: 'none', stroke: 'var(--coast)', 'stroke-width': 1.2 }, rose);
 el('path', { d: 'M0,-40 L7,0 L0,40 L-7,0 Z', fill: 'var(--ink)' }, rose);
 el('path', { d: 'M-40,0 L0,-6 L40,0 L0,6 Z', fill: 'var(--coast)' }, rose);
 el('path', { d: 'M0,-40 L7,0 L0,0 Z', fill: 'var(--red)' }, rose);
 const nlab = el('text', { x: 0, y: -46, 'text-anchor': 'middle', 'font-family': 'DIN Condensed', 'font-size': 18, fill: 'var(--ink)' }, rose);
 nlab.textContent = 'N';
-const legend = el('g', { transform: 'translate(20,656)' });
+const legend = el('g', { transform: 'translate(20,672)' });
 el('circle', { cx: 7, cy: 0, r: 7, fill: 'var(--red)', stroke: '#fbf7ee', 'stroke-width': 2 }, legend);
 const l1 = el('text', { x: 20, y: 6, 'font-family': 'Avenir Next Condensed', 'font-weight': 700, 'font-size': 17, fill: 'var(--ink)' }, legend);
 l1.textContent = 'Lead story';
