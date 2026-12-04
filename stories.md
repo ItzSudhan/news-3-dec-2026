@@ -108,6 +108,8 @@ Count shown in the image: 27 stories (the Saudi card carries items 3 and 4; the 
 - Brazil stocks fall (Rio Times 1.11%, ad-hoc-news 0.98%: sources disagree) and Argentina peso 2026 low (one source only) - cut.
 - Russia summons UK and French envoys over a "transcript" (one source), Japan scrambles jets at Chinese air patrol, AFI films of 2026 - cut for space.
 - Germany summons Russia's ambassador over its Kyiv embassy; Trump denies plan to fire Hegseth; Sheikh Hasina delays return; Gaza stabilisation force to deploy 500 - found late, not used.
+- Warren Buffett's death - died and announced 1 December (Berkshire Hathaway; ABC, TIME).
+- Supreme Court hears AR-15 ban challenge - argued 2 December.
 - Senate passes Epstein Files Transparency Act II - 2 December.
 - Kyiv opera / German embassy drone strike - 2 December.
 - Rubio "war could spread" at NATO - 2 December.
