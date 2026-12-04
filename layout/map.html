@@ -111,7 +111,7 @@
   </div>
 </div>
 
-<div class="hero" style="left:308px; top:282px; width:252px; height:116px;" data-lon="34.4" data-lat="31.4" data-hero="1">
+<div class="hero" style="left:300px; top:284px; width:262px; height:102px;" data-lon="34.4" data-lat="31.4" data-hero="1">
   <svg class="vig" viewBox="0 0 80 80" style="flex:0 0 70px; width:70px; height:70px;">
     <path d="M14 18 C10 8 26 4 30 10 C34 2 50 4 50 13 C60 11 64 22 56 25 L18 25 C10 25 8 19 14 18 Z" fill="#8c98a3" stroke="#1c1815" stroke-width="2"/>
     <path d="M20 30 L16 40 M32 30 L28 40 M44 30 L40 40 M56 30 L52 40" stroke="#3d6f9e" stroke-width="2.5"/>
@@ -122,7 +122,7 @@
   <div class="txt">
     <div class="k">GAZA · WINTER STORM</div>
     <div class="big">20,000+</div>
-    <div class="hl">tents flooded or damaged; a boy, 5, drowns</div>
+    <div class="hl">tents flooded; a boy, 5, drowned</div>
   </div>
 </div>
 
@@ -185,8 +185,8 @@
 <div class="lab" style="left:636px; top:370px; width:124px;" data-lon="56.3" data-lat="26.6"><i>HORMUZ</i>Iran says tanker hit a mine</div>
 <div class="lab" style="left:398px; top:414px; width:168px;" data-lon="24.9" data-lat="12.05"><i>SUDAN</i>UN condemns drone strike on aid guesthouse in Nyala</div>
 <div class="lab" style="left:646px; top:262px; width:190px;" data-lon="85.3" data-lat="27.7"><i>NEPAL</i>3,915 flood-missing declared dead</div>
-<div class="lab" style="left:840px; top:226px; width:176px;" data-lon="127" data-lat="37.5"><i>SEOUL</i>Top court finalises ex-first lady Kim Keon Hee's 5-year term</div>
-<div class="lab" style="left:840px; top:342px; width:176px;" data-lon="125" data-lat="29"><i>EAST CHINA SEA</i>Japan scrambles jets as Chinese bombers patrol</div>
+<div class="lab" style="left:856px; top:206px; width:160px;" data-lon="127" data-lat="37.5"><i>SEOUL</i>Ex-first lady Kim Keon Hee's 5-year term made final</div>
+<div class="lab" style="left:840px; top:342px; width:176px;" data-lon="125" data-lat="29"><i>EAST CHINA SEA</i>Japan scrambles jets at Chinese air patrol</div>
 <div class="lab" style="left:806px; top:600px; width:210px;" data-lon="149.1" data-lat="-35.3"><i>AUSTRALIA</i>Albanese: Five Eyes working on AI threat to encryption</div>
 <div class="lab" style="left:228px; top:414px; width:156px;" data-lon="-66.9" data-lat="10.5"><i>VENEZUELA</i>Edmundo González flies home after 27 months in exile</div>
 <div class="lab" style="left:300px; top:500px; width:128px;" data-lon="-46.6" data-lat="-23.5"><i>BRAZIL</i>Stocks fall 1.1%</div>
@@ -304,6 +304,23 @@ el('circle', { cx: 6, cy: 22, r: 4.5, fill: 'var(--ink)', stroke: '#fbf7ee', 'st
 const l2 = el('text', { x: 18, y: 27, 'font-family': 'Avenir Next Condensed', 'font-weight': 700, 'font-size': 14, fill: 'var(--ink)' }, legend);
 l2.textContent = 'Also reported 3 Dec';
 
+// small pictograms drawn at each labelled place, keyed by the label's place name
+const ICONS = {
+  'WASHINGTON': [['M-7,6 H7 M-6,6 V1 H6 V6 M-4,1 C-4,-6 4,-6 4,1 M0,-5 V-8', 'none', 1.6]],
+  'MOSCOW': [['M-4,-6 H3 L5,-4 V6 H-4 Z', '#fbf7ee', 1.4], ['M-2,-2 H3 M-2,1 H3 M-2,4 H2', 'none', 1.1]],
+  'SAROV, RUSSIA': [['M0,-7 C4,-3 6,0 4,4 C3,6 -3,6 -4,4 C-6,0 -2,-2 0,-7 Z', '#e8642a', 1.2]],
+  'PARIS': [['M0,-7 L6,-4 V1 C6,4 3,6 0,7 C-3,6 -6,4 -6,1 V-4 Z', '#9fb3c8', 1.4]],
+  'HORMUZ': [['M-7,1 H7 L5,5 H-5 Z', '#5b5045', 1.2], ['M-3,-4 H2 V1 H-3 Z', '#fbf7ee', 1.2]],
+  'SUDAN': [['M-5,-5 L5,5 M5,-5 L-5,5', 'none', 1.8], ['M-5,-5 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 M5,5 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 M5,-5 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 M-5,5 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0', '#fbf7ee', 1.1]],
+  'NEPAL': [['M-7,-1 C-5,-4 -3,2 0,-1 C3,-4 5,2 7,-1 M-7,4 C-5,1 -3,7 0,4 C3,1 5,7 7,4', 'none', 1.7, '#2f6c9e']],
+  'SEOUL': [['M-6,6 L1,-1', 'none', 2.4], ['M-1,-7 L5,-1 L2,2 L-4,-4 Z', '#8a6a3a', 1.2]],
+  'EAST CHINA SEA': [['M0,-7 L1.5,-2 L7,1 L7,2.5 L1.5,1 L1,5 L3,6.5 V7.5 L0,6.5 L-3,7.5 V6.5 L-1,5 L-1.5,1 L-7,2.5 L-7,1 L-1.5,-2 Z', '#1c1815', 0.6]],
+  'AUSTRALIA': [['M-5,-1 H5 V7 H-5 Z', '#e9b84a', 1.3], ['M-3,-1 V-4 C-3,-8 3,-8 3,-4 V-1', 'none', 1.5]],
+  'VENEZUELA': [['M0,-7 L1.5,-2 L7,1 L7,2.5 L1.5,1 L1,5 L3,6.5 V7.5 L0,6.5 L-3,7.5 V6.5 L-1,5 L-1.5,1 L-7,2.5 L-7,1 L-1.5,-2 Z', '#17324d', 0.6, null, 45]],
+  'BRAZIL': [['M0,7 L-5,1 H-2 V-6 H2 V1 H5 Z', '#b3221a', 0.8]],
+  'ARGENTINA': [['M0,7 L-5,1 H-2 V-6 H2 V1 H5 Z', '#b3221a', 0.8]]
+};
+
 // leader lines from each card/label to its place
 const leaders = el('g', {});
 for (const box of document.querySelectorAll('[data-lon]')) {
@@ -315,7 +332,17 @@ for (const box of document.querySelectorAll('[data-lon]')) {
     el('line', { x1: ax, y1: ay, x2: x, y2: y, stroke: '#fbf7ee', 'stroke-width': hero ? 5 : 4, 'stroke-linecap': 'round' }, leaders);
     el('line', { x1: ax, y1: ay, x2: x, y2: y, stroke: hero ? 'var(--red)' : 'var(--ink)', 'stroke-width': hero ? 2.4 : 1.6 }, leaders);
   }
-  el('circle', { cx: x, cy: y, r: hero ? 6.5 : 4.5, fill: hero ? 'var(--red)' : 'var(--ink)', stroke: '#fbf7ee', 'stroke-width': 2 }, leaders);
+  const tag = box.querySelector('i');
+  const icon = tag && ICONS[tag.textContent.trim()];
+  if (icon) {
+    el('circle', { cx: x, cy: y, r: 10.5, fill: '#fbf7ee', stroke: 'var(--ink)', 'stroke-width': 1.6 }, leaders);
+    for (const [d, fill, sw, stroke, rot] of icon) {
+      el('path', { d, fill, stroke: stroke || 'var(--ink)', 'stroke-width': sw, 'stroke-linejoin': 'round', 'stroke-linecap': 'round',
+                   transform: `translate(${x.toFixed(1)},${y.toFixed(1)}) scale(0.95)` + (rot ? ` rotate(${rot})` : '') }, leaders);
+    }
+  } else {
+    el('circle', { cx: x, cy: y, r: hero ? 6.5 : 4.5, fill: hero ? 'var(--red)' : 'var(--ink)', stroke: '#fbf7ee', 'stroke-width': 2 }, leaders);
+  }
 }
 </script>
 </body>
