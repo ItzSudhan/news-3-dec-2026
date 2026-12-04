@@ -28,8 +28,8 @@
                 font-size: 74px; line-height: 62px; height: 62px; overflow: hidden; letter-spacing: 0.5px; color: var(--ink); white-space: nowrap; }
   .mast .count { position: absolute; right: 16px; top: 12px; width: 196px; height: 72px; background: var(--ink); color: var(--paper2);
                  text-align: center; padding-top: 6px; }
-  .mast .count b { display: block; font-family: "DIN Condensed", sans-serif; font-size: 40px; line-height: 38px; }
-  .mast .count span { font-size: 15px; font-weight: 700; letter-spacing: 1px; }
+  .mast .count b { display: block; font-family: "DIN Condensed", sans-serif; font-size: 44px; line-height: 40px; }
+  .mast .count span { font-size: 16.5px; font-weight: 700; letter-spacing: 0.5px; }
 
   svg#map { position: absolute; left: 0; top: 0; z-index: 1; }
 
@@ -38,32 +38,32 @@
           box-shadow: 4px 4px 0 rgba(28,24,21,0.85); padding: 6px 8px 6px 6px; display: flex; gap: 6px; }
   .hero svg.vig { flex: 0 0 76px; width: 76px; height: 76px; }
   .hero .txt { flex: 1 1 auto; min-width: 0; }
-  .hero .k { font-size: 13px; font-weight: 700; letter-spacing: 1.5px; color: var(--red); line-height: 14px; }
-  .hero .big { font-family: "DIN Condensed", sans-serif; font-weight: 700; font-size: 38px; line-height: 36px; margin-top: 3px; color: var(--ink); }
-  .hero .hl { font-size: 15.5px; font-weight: 700; line-height: 17px; margin-top: 2px; }
-  .hero .hl2 { font-size: 15px; font-weight: 600; line-height: 16.5px; margin-top: 4px; color: var(--muted); }
+  .hero .k { font-size: 14px; font-weight: 700; letter-spacing: 1px; color: var(--red); line-height: 15px; }
+  .hero .big { font-family: "DIN Condensed", sans-serif; font-weight: 700; font-size: 44px; line-height: 41px; margin-top: 3px; color: var(--ink); white-space: nowrap; }
+  .hero .hl { font-size: 18.5px; font-weight: 700; line-height: 20px; margin-top: 3px; }
+  .hero .hl2 { font-size: 18px; font-weight: 700; line-height: 19.5px; margin-top: 5px; color: var(--muted); }
 
-  /* medium labels */
-  .lab { position: absolute; z-index: 2; background: rgba(251,247,238,0.93); border-left: 4px solid var(--red);
-         padding: 3px 6px 4px 6px; font-size: 16.5px; font-weight: 700; line-height: 18px; }
-  .lab i { font-style: normal; color: var(--red); letter-spacing: 1px; font-size: 13px; display: block; line-height: 14px; }
+  /* medium labels: place name inline, in red, same size */
+  .lab { position: absolute; z-index: 2; background: rgba(251,247,238,0.95); border-left: 5px solid var(--red);
+         padding: 3px 7px 4px 7px; font-size: 20px; font-weight: 700; line-height: 22px; }
+  .lab i { font-style: normal; color: var(--red); letter-spacing: 0.3px; }
 
   /* bottom band */
-  .band { position: absolute; left: 0; top: 684px; width: 1024px; height: 340px; background: var(--paper);
+  .band { position: absolute; left: 0; top: 712px; width: 1024px; height: 312px; background: var(--paper);
           border-top: 3px double var(--ink); }
-  .band h2 { position: absolute; left: 18px; top: 10px; font-size: 16px; letter-spacing: 3px; color: var(--red); font-weight: 700; }
-  .list { position: absolute; left: 16px; top: 34px; width: 646px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; row-gap: 8px; }
-  .item { font-size: 19px; font-weight: 700; line-height: 21px; border-top: 1px solid rgba(28,24,21,0.35); padding-top: 5px; }
-  .item i { font-style: normal; color: var(--red); font-size: 14px; letter-spacing: 1px; display: block; line-height: 16px; }
-  .mk { position: absolute; left: 676px; top: 12px; width: 332px; height: 300px; background: var(--navy); color: #f4efe2; padding: 10px 14px; }
-  .mk h3 { font-size: 15px; letter-spacing: 3px; color: #ffcf7a; font-weight: 700; }
-  .row { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid rgba(255,255,255,0.18); padding: 5px 0 4px; }
-  .row .n { font-size: 17px; font-weight: 700; }
-  .row .v { font-family: "DIN Condensed", sans-serif; font-size: 25px; line-height: 24px; }
-  .row .d { font-family: "DIN Condensed", sans-serif; font-size: 22px; width: 76px; text-align: right; }
+  .band h2 { position: absolute; left: 18px; top: 8px; font-size: 17px; letter-spacing: 3px; color: var(--red); font-weight: 700; }
+  .list { position: absolute; left: 16px; top: 34px; width: 648px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; row-gap: 8px; }
+  .item { font-size: 22px; font-weight: 700; line-height: 24px; border-top: 1px solid rgba(28,24,21,0.35); padding-top: 4px; }
+  .item i { font-style: normal; color: var(--red); letter-spacing: 0.3px; }
+  .mk { position: absolute; left: 676px; top: 10px; width: 334px; height: 284px; background: var(--navy); color: #f4efe2; padding: 8px 14px; }
+  .mk h3 { font-size: 16px; letter-spacing: 2px; color: #ffcf7a; font-weight: 700; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid rgba(255,255,255,0.18); padding: 2px 0 0; height: 36px; }
+  .row .n { font-size: 20px; font-weight: 700; width: 92px; }
+  .row .v { font-family: "DIN Condensed", sans-serif; font-size: 31px; line-height: 30px; }
+  .row .d { font-family: "DIN Condensed", sans-serif; font-size: 29px; width: 84px; text-align: right; }
   .up { color: #7fd39a; } .dn { color: #ff8a7a; }
-  .mk .note { font-size: 15px; font-weight: 700; line-height: 18px; margin-top: 8px; }
-  .foot { position: absolute; left: 18px; top: 318px; font-size: 12px; color: var(--muted); letter-spacing: 0.5px; }
+  .mk .note { font-size: 18px; font-weight: 700; line-height: 20px; margin-top: 6px; }
+  .foot { position: absolute; left: 18px; top: 296px; font-size: 11.5px; color: var(--muted); letter-spacing: 0.3px; }
 </style>
 </head>
 <body>
@@ -71,13 +71,13 @@
 <div class="mast">
   <div class="kick">THE WORLD'S NEWS IN ONE DAY</div>
   <div class="date">THURSDAY 3 DECEMBER 2026</div>
-  <div class="count"><b>31 STORIES</b><span>6 CONTINENTS · ONE DAY</span></div>
+  <div class="count"><b>27 STORIES</b><span>6 CONTINENTS · ONE DAY</span></div>
 </div>
 
 <svg id="map" width="1024" height="1024" viewBox="0 0 1024 1024"></svg>
 
 <!-- ============ HERO CARDS ============ -->
-<div class="hero" style="left:10px; top:104px; width:290px; height:128px;" data-lon="-74" data-lat="40.7" data-hero="1">
+<div class="hero" style="left:8px; top:104px; width:338px; height:142px;" data-lon="-74" data-lat="40.7" data-hero="1">
   <svg class="vig" viewBox="0 0 80 80">
     <circle cx="36" cy="40" r="27" fill="#e9b84a" stroke="#1c1815" stroke-width="2.5"/>
     <circle cx="36" cy="40" r="21" fill="none" stroke="#a87a1e" stroke-width="1.5"/>
@@ -93,8 +93,8 @@
   </div>
 </div>
 
-<div class="hero" style="left:368px; top:100px; width:246px; height:120px;" data-lon="30.5" data-lat="50.45" data-hero="1">
-  <svg class="vig" viewBox="0 0 80 80">
+<div class="hero" style="left:650px; top:106px; width:232px; height:160px;" data-lon="30.5" data-lat="50.45" data-hero="1">
+  <svg class="vig" viewBox="0 0 80 80" style="flex:0 0 58px; width:58px; height:58px;">
     <path d="M8 6 L30 30" stroke="#1c1815" stroke-width="3"/>
     <path d="M27 27 L35 35 L30 25 Z" fill="#1c1815"/>
     <rect x="10" y="40" width="62" height="34" fill="#d9cdb4" stroke="#1c1815" stroke-width="2.5"/>
@@ -106,13 +106,13 @@
   </svg>
   <div class="txt">
     <div class="k">UKRAINE</div>
-    <div class="big" style="font-size:34px; line-height:32px;">KYIV MALL<br>4 KILLED</div>
+    <div class="big" style="font-size:40px; line-height:39px;">KYIV MALL<br>4 KILLED</div>
     <div class="hl">by a Russian missile</div>
   </div>
 </div>
 
-<div class="hero" style="left:300px; top:284px; width:262px; height:102px;" data-lon="34.4" data-lat="31.4" data-hero="1">
-  <svg class="vig" viewBox="0 0 80 80" style="flex:0 0 70px; width:70px; height:70px;">
+<div class="hero" style="left:280px; top:262px; width:256px; height:136px;" data-lon="34.4" data-lat="31.4" data-hero="1">
+  <svg class="vig" viewBox="0 0 80 80" style="flex:0 0 64px; width:64px; height:64px;">
     <path d="M14 18 C10 8 26 4 30 10 C34 2 50 4 50 13 C60 11 64 22 56 25 L18 25 C10 25 8 19 14 18 Z" fill="#8c98a3" stroke="#1c1815" stroke-width="2"/>
     <path d="M20 30 L16 40 M32 30 L28 40 M44 30 L40 40 M56 30 L52 40" stroke="#3d6f9e" stroke-width="2.5"/>
     <path d="M6 66 L22 44 L38 66 Z" fill="#efe6d2" stroke="#1c1815" stroke-width="2.5"/>
@@ -121,12 +121,12 @@
   </svg>
   <div class="txt">
     <div class="k">WINTER STORM</div>
-    <div class="big" style="font-size:36px;">GAZA FLOODS</div>
-    <div class="hl">20,000+ tents flooded; a boy, 5, drowned</div>
+    <div class="big" style="font-size:42px;">GAZA FLOODS</div>
+    <div class="hl">20,000+ tents flooded, officials say; a boy, 5, drowned</div>
   </div>
 </div>
 
-<div class="hero" style="left:604px; top:430px; width:184px; height:230px; flex-direction:column;" data-lon="46.7" data-lat="24.7" data-hero="1">
+<div class="hero" style="left:612px; top:436px; width:190px; height:270px; flex-direction:column;" data-lon="46.7" data-lat="24.7" data-hero="1">
   <div style="display:flex; gap:6px;">
     <svg class="vig" viewBox="0 0 80 80" style="flex:0 0 60px; width:60px; height:60px;">
       <rect x="30" y="22" width="22" height="56" fill="#b8c4cc" stroke="#1c1815" stroke-width="2.5"/>
@@ -138,14 +138,14 @@
     </svg>
     <div class="txt">
       <div class="k">SAUDI ARABIA</div>
-      <div class="big" style="font-size:30px; line-height:28px;">RIYADH<br>HIT</div>
+      <div class="big" style="font-size:40px; line-height:37px;">RIYADH<br>HIT</div>
     </div>
   </div>
   <div class="hl">Houthi missile downed; debris hits office tower, 4 hurt</div>
-  <div class="hl2">Syria's navy chief among 4 officers killed at a Saudi naval base; cause disputed</div>
+  <div class="hl2">Syria's navy chief among 4 officers killed at a Saudi base; cause disputed</div>
 </div>
 
-<div class="hero" style="left:424px; top:484px; width:172px; height:184px; flex-direction:column;" data-lon="38.7" data-lat="9.0" data-hero="1">
+<div class="hero" style="left:404px; top:486px; width:198px; height:200px; flex-direction:column;" data-lon="38.7" data-lat="9.0" data-hero="1">
   <div style="display:flex; gap:6px;">
     <svg class="vig" viewBox="0 0 80 80" style="flex:0 0 58px; width:58px; height:58px;">
       <path d="M10 14 H58 V70 H10 Z" fill="#f4ecd8" stroke="#1c1815" stroke-width="2.5"/>
@@ -155,14 +155,15 @@
     </svg>
     <div class="txt">
       <div class="k">NEW SYSTEM</div>
-      <div class="big" style="font-size:31px; line-height:30px;">ETHIOPIA</div>
+      <div class="big" style="font-size:40px; line-height:38px;">ETHIOPIA</div>
     </div>
   </div>
   <div class="hl">Lawmakers vote for a presidential system; PM Abiy Ahmed to become president in April 2027</div>
 </div>
 
-<div class="hero" style="left:792px; top:406px; width:224px; height:168px;" data-lon="77.2" data-lat="28.6" data-hero="1">
-  <svg class="vig" viewBox="0 0 80 80" style="flex:0 0 62px; width:62px; height:62px;">
+<div class="hero" style="left:796px; top:362px; width:220px; height:188px; flex-direction:column;" data-lon="77.2" data-lat="28.6" data-hero="1">
+  <div style="display:flex; gap:6px;">
+  <svg class="vig" viewBox="0 0 80 80" style="flex:0 0 58px; width:58px; height:58px;">
     <path d="M40 8 V22" stroke="#1c1815" stroke-width="2"/>
     <rect x="40" y="8" width="18" height="4" fill="#f08a24"/><rect x="40" y="12" width="18" height="4" fill="#ffffff" stroke="#ddd" stroke-width="0.3"/><rect x="40" y="16" width="18" height="4" fill="#1f8a3a"/>
     <path d="M14 40 C14 26 66 26 66 40 Z" fill="#d9cdb4" stroke="#1c1815" stroke-width="2.5"/>
@@ -172,36 +173,35 @@
   </svg>
   <div class="txt">
     <div class="k">PARLIAMENT</div>
-    <div class="big" style="font-size:36px; line-height:34px;">INDIA<br>850 SEATS</div>
-    <div class="hl">Upper house votes 177–65 to enlarge the Lok Sabha; states must ratify</div>
+    <div class="big" style="font-size:44px;">INDIA</div>
   </div>
+  </div>
+  <div class="big" style="font-size:46px; line-height:42px; margin-top:0;">850 SEATS</div>
+  <div class="hl">Upper house votes 177–65 to enlarge the Lok Sabha; states must ratify</div>
 </div>
 
 <!-- ============ MEDIUM LABELS ============ -->
-<div class="lab" style="left:8px; top:254px; width:170px;" data-lon="-77" data-lat="38.9"><i>WASHINGTON</i>Senators grill Nvidia's Jensen Huang over alleged spy affair</div>
-<div class="lab" style="left:640px; top:104px; width:206px;" data-lon="37.6" data-lat="55.75"><i>MOSCOW</i>Russia summons UK, French envoys over call "transcript" both call fake</div>
-<div class="lab" style="left:654px; top:192px; width:196px;" data-lon="43.3" data-lat="54.9"><i>SAROV, RUSSIA</i>Fire at nuclear-weapons lab kills 5</div>
-<div class="lab" style="left:300px; top:212px; width:146px;" data-lon="2.35" data-lat="48.9"><i>PARIS</i>Denmark signs nuclear-deterrence pact with France</div>
-<div class="lab" style="left:636px; top:370px; width:124px;" data-lon="56.3" data-lat="26.6"><i>HORMUZ</i>Iran says tanker hit a mine</div>
-<div class="lab" style="left:398px; top:414px; width:168px;" data-lon="24.9" data-lat="12.05"><i>SUDAN</i>UN condemns drone strike on aid guesthouse in Nyala</div>
-<div class="lab" style="left:646px; top:262px; width:190px;" data-lon="85.3" data-lat="27.7"><i>NEPAL</i>3,915 flood-missing declared dead</div>
-<div class="lab" style="left:856px; top:206px; width:160px;" data-lon="127" data-lat="37.5"><i>SEOUL</i>Ex-first lady Kim Keon Hee's 5-year term made final</div>
-<div class="lab" style="left:840px; top:342px; width:176px;" data-lon="125" data-lat="29"><i>EAST CHINA SEA</i>Japan scrambles jets at Chinese air patrol</div>
-<div class="lab" style="left:806px; top:600px; width:210px;" data-lon="149.1" data-lat="-35.3"><i>AUSTRALIA</i>Albanese: Five Eyes working on AI threat to encryption</div>
-<div class="lab" style="left:228px; top:414px; width:156px;" data-lon="-66.9" data-lat="10.5"><i>VENEZUELA</i>Edmundo González flies home after 27 months in exile</div>
-<div class="lab" style="left:300px; top:500px; width:128px;" data-lon="-46.6" data-lat="-23.5"><i>BRAZIL</i>Stocks fall 1.1%</div>
-<div class="lab" style="left:262px; top:596px; width:166px;" data-lon="-58.4" data-lat="-34.6"><i>ARGENTINA</i>Peso closes at 2026 low: 1,618 per dollar</div>
+<div class="lab" style="left:8px; top:258px; width:168px;" data-lon="-77" data-lat="38.9"><i>WASHINGTON</i> Senators grill Nvidia's Huang over alleged spy ties</div>
+<div class="lab" style="left:8px; top:384px; width:172px;" data-lon="-66.9" data-lat="10.5"><i>VENEZUELA</i> Edmundo González flies home after 27 months in exile</div>
+<div class="lab" style="left:352px; top:104px; width:152px;" data-lon="2.35" data-lat="48.9"><i>PARIS</i> Denmark, France sign nuclear-deterrence pact</div>
+<div class="lab" style="left:510px; top:104px; width:134px;" data-lon="43.3" data-lat="54.9"><i>SAROV</i> Fire kills 5 at Russian nuclear-arms lab</div>
+<div class="lab" style="left:888px; top:106px; width:128px;" data-lon="127" data-lat="37.5"><i>SEOUL</i> Ex-first lady Kim Keon Hee's 5-year term made final</div>
+<div class="lab" style="left:644px; top:360px; width:132px;" data-lon="56.3" data-lat="26.6"><i>HORMUZ</i> Iran says a tanker hit a mine</div>
+<div class="lab" style="left:280px; top:406px; width:248px;" data-lon="24.9" data-lat="12.05"><i>SUDAN</i> UN condemns drone strike on aid guesthouse in Nyala</div>
+<div class="lab" style="left:806px; top:598px; width:210px;" data-lon="149.1" data-lat="-35.3"><i>AUSTRALIA</i> Albanese: Five Eyes working on AI threat to encryption</div>
 
 <!-- ============ BOTTOM BAND ============ -->
 <div class="band">
   <h2>ALSO ON THURSDAY</h2>
   <div class="list">
-    <div class="item"><i>ISRAEL</i>All 6 of Bennett's MPs break away to negotiate with Eisenkot on a government</div>
-    <div class="item"><i>SPORT</i>NFL: Chiefs 17–10 Rams<br>Premier League: Tottenham 1–1 Fulham</div>
-    <div class="item"><i>CLIMATE</i>November ran ~2°C above pre-industrial, a first for any month (preliminary Copernicus data)</div>
-    <div class="item"><i>CANADA</i>Carney concedes Canada will miss its 2030 emissions target</div>
-    <div class="item"><i>FILM</i>AFI names its films of 2026, incl. The Odyssey and Dune: Part Three</div>
-    <div class="item"><i>US · ENERGY</i>Trump signs bipartisan permitting overhaul; critics call it an environmental rollback</div>
+    <div class="item"><i>ISRAEL</i> All 6 of Bennett's MPs break away to talk with Eisenkot</div>
+    <div class="item"><i>US JOBS</i> Jobless claims fall to 181,000, the lowest since 1969</div>
+    <div class="item"><i>NORWAY</i> Nobel peace prize chair ousted in a rare move</div>
+    <div class="item"><i>US</i> Trump signs permitting overhaul; critics call it a rollback</div>
+    <div class="item"><i>NEPAL</i> 3,915 missing since August floods declared dead</div>
+    <div class="item"><i>CANADA</i> Carney concedes Canada will miss its 2030 climate target</div>
+    <div class="item"><i>CLIMATE</i> November ~2°C above pre-industrial (early data)</div>
+    <div class="item"><i>SPORT</i> NFL: Chiefs 17–10 Rams · EPL: Spurs 1–1 Fulham</div>
   </div>
   <div class="mk">
     <h3>MARKETS · THURSDAY CLOSE</h3>
@@ -211,14 +211,14 @@
     <div class="row"><span class="n">Bitcoin</span><span class="v">$52,124</span><span class="d dn">−12%</span></div>
     <div class="row"><span class="n">Gold</span><span class="v">$3,738</span><span class="d up">+2.1%</span></div>
     <div class="row"><span class="n">Brent oil</span><span class="v">$92.80</span><span class="d dn">−2.7%</span></div>
-    <div class="note">Cybersecurity stocks rally on the encryption alarm; bitcoin holder Strategy −15.5%</div>
+    <div class="note">Cybersecurity stocks rally on the alarm</div>
   </div>
-  <div class="foot">Thursday 3 December 2026 · 31 stories on 6 continents · sources: AP, Reuters, AFP, Al Jazeera, CNBC, NBC, ABC, UPI · gold/oil 21:10 GMT</div>
+  <div class="foot">Thursday 3 December 2026 · 27 stories on 6 continents · sources: AP, Reuters, AFP, BBC, Al Jazeera, CNBC, NBC, ABC, UPI · gold/oil 21:10 GMT</div>
 </div>
 
 <script>
 // ---------- projection: Miller cylindrical, lon -128..158, lat 76 (top) ----------
-const LON0 = -128, PXDEG = 3.58, TOP = 96, MAPBOTTOM = 676;
+const LON0 = -128, PXDEG = 3.58, TOP = 96, MAPBOTTOM = 712;
 const PXRAD = PXDEG * 180 / Math.PI;
 const miller = lat => 1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * lat * Math.PI / 180));
 const YMAX = miller(76);
@@ -289,26 +289,26 @@ for (const k in SEAS) el('path', { d: pathOf(SEAS[k]), fill: 'var(--ocean)', str
 el('rect', { x: 0.5, y: TOP, width: 1023, height: MAPBOTTOM - TOP, fill: 'none', stroke: 'var(--ink)', 'stroke-width': 1.5 }, g);
 
 // compass rose and legend in the empty South Pacific
-const rose = el('g', { transform: 'translate(86,560)' });
+const rose = el('g', { transform: 'translate(90,586)' });
 el('circle', { cx: 0, cy: 0, r: 30, fill: 'none', stroke: 'var(--coast)', 'stroke-width': 1.2 }, rose);
 el('path', { d: 'M0,-40 L7,0 L0,40 L-7,0 Z', fill: 'var(--ink)' }, rose);
 el('path', { d: 'M-40,0 L0,-6 L40,0 L0,6 Z', fill: 'var(--coast)' }, rose);
 el('path', { d: 'M0,-40 L7,0 L0,0 Z', fill: 'var(--red)' }, rose);
 const nlab = el('text', { x: 0, y: -46, 'text-anchor': 'middle', 'font-family': 'DIN Condensed', 'font-size': 18, fill: 'var(--ink)' }, rose);
 nlab.textContent = 'N';
-const legend = el('g', { transform: 'translate(22,630)' });
-el('circle', { cx: 6, cy: 0, r: 6, fill: 'var(--red)', stroke: '#fbf7ee', 'stroke-width': 2 }, legend);
-const l1 = el('text', { x: 18, y: 5, 'font-family': 'Avenir Next Condensed', 'font-weight': 700, 'font-size': 14, fill: 'var(--ink)' }, legend);
+const legend = el('g', { transform: 'translate(20,656)' });
+el('circle', { cx: 7, cy: 0, r: 7, fill: 'var(--red)', stroke: '#fbf7ee', 'stroke-width': 2 }, legend);
+const l1 = el('text', { x: 20, y: 6, 'font-family': 'Avenir Next Condensed', 'font-weight': 700, 'font-size': 17, fill: 'var(--ink)' }, legend);
 l1.textContent = 'Lead story';
-el('circle', { cx: 6, cy: 22, r: 4.5, fill: 'var(--ink)', stroke: '#fbf7ee', 'stroke-width': 2 }, legend);
-const l2 = el('text', { x: 18, y: 27, 'font-family': 'Avenir Next Condensed', 'font-weight': 700, 'font-size': 14, fill: 'var(--ink)' }, legend);
+el('circle', { cx: 7, cy: 26, r: 5, fill: 'var(--ink)', stroke: '#fbf7ee', 'stroke-width': 2 }, legend);
+const l2 = el('text', { x: 20, y: 32, 'font-family': 'Avenir Next Condensed', 'font-weight': 700, 'font-size': 17, fill: 'var(--ink)' }, legend);
 l2.textContent = 'Also reported 3 Dec';
 
 // small pictograms drawn at each labelled place, keyed by the label's place name
 const ICONS = {
   'WASHINGTON': [['M-7,6 H7 M-6,6 V1 H6 V6 M-4,1 C-4,-6 4,-6 4,1 M0,-5 V-8', 'none', 1.6]],
   'MOSCOW': [['M-4,-6 H3 L5,-4 V6 H-4 Z', '#fbf7ee', 1.4], ['M-2,-2 H3 M-2,1 H3 M-2,4 H2', 'none', 1.1]],
-  'SAROV, RUSSIA': [['M0,-7 C4,-3 6,0 4,4 C3,6 -3,6 -4,4 C-6,0 -2,-2 0,-7 Z', '#e8642a', 1.2]],
+  'SAROV': [['M0,-7 C4,-3 6,0 4,4 C3,6 -3,6 -4,4 C-6,0 -2,-2 0,-7 Z', '#e8642a', 1.2]],
   'PARIS': [['M0,-7 L6,-4 V1 C6,4 3,6 0,7 C-3,6 -6,4 -6,1 V-4 Z', '#9fb3c8', 1.4]],
   'HORMUZ': [['M-7,1 H7 L5,5 H-5 Z', '#5b5045', 1.2], ['M-3,-4 H2 V1 H-3 Z', '#fbf7ee', 1.2]],
   'SUDAN': [['M-5,-5 L5,5 M5,-5 L-5,5', 'none', 1.8], ['M-5,-5 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 M5,5 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 M5,-5 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 M-5,5 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0', '#fbf7ee', 1.1]],
