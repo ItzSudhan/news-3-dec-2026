@@ -50,8 +50,10 @@ Items found but dropped (another day, a single source, or too minor for the spac
 13. **South Korea** - Supreme Court finalises ex-first lady Kim Keon Hee's 5-year sentence.
     - https://www.plataformamedia.com/en/2026/12/03/supreme-court-upholds-five-years-in-prison-for-former-south-korean-first-lady-kim-keon-hee/
     - https://www.koreaherald.com/article/10958142
-14. **Australia** - PM Albanese says Australia is working with Five Eyes partners on the AI threat to encryption.
-    - https://www.abc.net.au/news/2026-12-03/tech-companies-ai-warning-about-encryption/107459512
+14. **Australia** - The Australian Signals Directorate publishes "Acting now on post-quantum cryptography" (3 December): frontier AI systems "are now also showing they can find weaknesses in some traditional asymmetric cryptography", so organisations "now need to respond faster".
+    - https://news.sulat.com/2026/12/03/asd-post-quantum-cryptography/
+    - https://www.cyberdaily.au/security/14537-cyber-agencies-and-big-tech-agree-the-time-for-post-quantum-cryptography-is-now
+    - https://www.abc.net.au/news/2026-12-03/tech-companies-ai-warning-about-encryption/107459512 (posted 11:04pm AEDT Thursday; its Albanese "Five Eyes" remarks were used in an earlier version of the image but dropped, because the update suggests they were made on Friday 4 December)
 15. **Venezuela** - Opposition leader Edmundo González leaves Madrid Thursday to return home after 27 months in exile.
     - https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place
     - https://www.upi.com/Top_News/World-News/2026/12/03/latam-venezuela-gonzalez-return-exile/5301796323107/
