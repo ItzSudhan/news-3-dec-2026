@@ -66,8 +66,9 @@ Items found but dropped (another day, a single source, or too minor for the spac
 17. **US jobless claims** - Labor Department (Thursday): initial claims fall 10,000 to 181,000 in the week to 28 November, the lowest since 1969 (Thanksgiving week may exaggerate the drop).
     - https://www.koreatimes.co.kr/world/20261204/us-weekly-jobless-claims-fall-to-575-year-low
     - https://www.fxstreet.com/news/us-initial-jobless-claims-dropped-to-181k-last-week-202612031339
-18. **Norway** - The governing Labour party does not renominate Jørgen Watne Frydnes as chair of the Norwegian Nobel Committee, reported Thursday as an ouster "in rare move" (BBC); Trump says on Thursday it shows the committee is "highly political".
-    - https://www.yahoo.com/news/world/articles/norway-ousts-nobel-peace-prize-041743950.html (BBC)
+18. **Norway / Nobel** - On Thursday Trump welcomes Norway's ouster of Nobel Peace Prize committee chair Jørgen Watne Frydnes, saying it shows the committee is "highly political and politically controlled". (The governing Labour party's decision not to renominate Frydnes was taken on Wednesday 2 December, so the image gives Thursday's reaction, not the decision.)
+    - https://www.washingtonpost.com/world/2026/12/03/trump-lauds-norways-decision-replace-nobel-peace-prize-committee-chair/
+    - https://www.yahoo.com/news/world/articles/norway-ousts-nobel-peace-prize-041743950.html (BBC: "In a Truth Social post on Thursday, Trump said...")
     - https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html
     - https://www.upi.com/Top_News/World-News/2026/12/03/Norway-nobel-prize-chair-removed/5831796304853
 19. **US permitting law** - Trump signs the bipartisan permitting overhaul (two-year target for major environmental reviews); environmental groups and Rep. Jared Huffman call it a major rollback of protections.
