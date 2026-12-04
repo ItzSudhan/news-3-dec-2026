@@ -87,9 +87,14 @@ Items found but dropped because they happened on another day are listed at the e
 29. **US permitting law** - Trump signs the Bipartisan American Affordability and Jobs Act of 2026 (permitting reform, two-year target for major environmental reviews) at the Interior Department; environmental groups and Rep. Jared Huffman call it a major rollback of protections.
     - https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns
     - https://gazette.com/2026/12/03/120426-news-infrastructure/
-30. **Film** - AFI Awards 2026 honorees announced: The Odyssey, Dune: Part Three, Obsession among the year's top films.
+30. **Film** - AFI announces its top 10 films of 2026 (Disclosure Day, Dune: Part Three, Elsinore, The Further Mis-Adventures of Cliff Booth, I Play Rocky, The Invite, Obsession, The Odyssey, Project Hail Mary, Wild Horse Nine).
     - https://editorial.rottentomatoes.com/article/2026-afi-winners
     - https://www.afi.com/news/afi-awards-2026-honorees-announced/
+31. **Canada** - PM Mark Carney concedes for the first time that Canada will miss its 2030 target (40-45% below 2005); on track for about 25%; shifts to an investment-led plan.
+    - https://abcnews.com/International/wireStory/carney-concedes-canada-miss-climate-targets-shifts-investment-138634593
+    - https://www.cbc.ca/news/politics/carney-canada-climate-targets-9.7446239
+
+Count shown in the image: 31 stories (the Saudi card carries two: items 3 and 4; the sport line carries two: items 27 and 28; the markets panel carries items 21-24). Continents: North America, South America, Europe, Africa, Asia, Oceania.
 
 ## Dropped (another day, or unconfirmed)
 
