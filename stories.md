@@ -81,10 +81,12 @@ Items found but dropped because they happened on another day are listed at the e
     - https://www.democracynow.org/2026/12/3/headlines
 27. **NFL** - Chiefs 17, Rams 10 (Thursday Night Football, SoFi Stadium); Chiefs 9-3.
     - https://sports.yahoo.com/nfl/live/chiefs-rams-score-live-updates-inactives-highlights-stats-where-to-watch-week-13-thursday-night-football-235524892.html
-28. **Premier League** - Tottenham 1-1 Fulham.
-    - https://dave.sport/news/premier-league-news-today-3-december-2026/
-29. **NBA** - Bones Hyland hits winner with 0.6 s left: Timberwolves 124-122 Clippers.
-    - https://kornradio.com/sports/thursday-sports-december-3-2026/
+28. **Premier League** - Tottenham 1-1 Fulham (Muniz 21', Bergvall 60').
+    - https://www.skysports.com/football/news/13618396/tottenham-1-1-fulham-lucas-bergvall-levels-after-rodrigo-muniz-finish-but-spurs-miss-rested-james-maddison
+    - https://www.thescore.com/epl/news/3674954/fulham-check-spurs-premier-league-momentum-in-draw
+29. **US permitting law** - Trump signs the Bipartisan American Affordability and Jobs Act of 2026 (permitting reform, two-year target for major environmental reviews) at the Interior Department; environmental groups and Rep. Jared Huffman call it a major rollback of protections.
+    - https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns
+    - https://gazette.com/2026/12/03/120426-news-infrastructure/
 30. **Film** - AFI Awards 2026 honorees announced: The Odyssey, Dune: Part Three, Obsession among the year's top films.
     - https://editorial.rottentomatoes.com/article/2026-afi-winners
     - https://www.afi.com/news/afi-awards-2026-honorees-announced/
@@ -98,5 +100,8 @@ Items found but dropped because they happened on another day are listed at the e
 - Oxford Word of the Year "slopaganda" - 1 December.
 - Yoon Suk Yeol sentence cut to 23 years - 4 December.
 - Senegal-Mauritania migrant shipwreck - capsized 1 December.
+- Southern California / Tijuana storm deaths - 1-2 December.
+- Tibet M7.0 earthquake - 22 October.
+- NBA Timberwolves 124-122 Clippers (Hyland winner) - only one low-grade source, dropped.
 - FAA ground stop - 13 November.
 - Mexico mayors arrested, France-Haiti indemnity bill, Serbia crypto arrests, Sylhet mall fire, Indonesia rare-earth claim, Abby Choi verdict - not confirmed in a dated source.
