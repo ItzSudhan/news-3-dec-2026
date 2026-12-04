@@ -8,7 +8,7 @@ Items found but dropped (another day, a single source, or too minor for the spac
 1. **Encryption scare sinks bitcoin** - Bitcoin down 12% at $52,124 on Thursday, low of $50,910, its lowest since August 2024, after the NSA, CISA and ONCD warned (Wednesday) that frontier AI models' math advances could have "real implications" for cryptography; agencies say no immediate, widespread threat.
    - https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html
    - https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk
-2. **Kyiv** - Russian missile hits a shopping centre in Obolon, northern Kyiv: 4 killed (mayor Klitschko); third straight day of strikes on the capital.
+2. **Kyiv** - Russian missile hits a shopping centre in Obolon, northern Kyiv: at least 4 killed (mayor Klitschko; Reuters, Al Jazeera); third straight day of strikes on the capital. Some Ukrainian outlets later gave 5 dead in Kyiv, with the fifth death's location unclear, so the image attributes the 4 to the mayor.
    - https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre
    - https://www.irishtimes.com/world/europe/2026/12/03/russia-strikes-shopping-centre-as-it-bombs-kyiv-for-third-consecutive-day/
 3. **Riyadh** - Saudi air defences down a Houthi missile early Thursday; debris hits an office tower in Al-Olaya, central Riyadh, injuring 4 (Civil Defense).
