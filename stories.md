@@ -92,9 +92,11 @@ Items found but dropped (another day, a single source, or too minor for the spac
 25. **Wall Street close** - Dow 51,156.87 (-0.2%), S&P 500 7,405.98 (+0.06%), Nasdaq 24,773.02 (+0.34%), ahead of Friday's jobs report.
     - https://aa.com.tr/en/economy/us-stocks-close-mixed-as-nasdaq-rises-dow-slips-ahead-of-jobs-report/4147304
     - https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/
-26. **Gold and oil** - Gold $3,738/oz (+2.1%), Brent $92.80 (-2.7%) at 21:10 GMT; Reuters also reported Brent down almost $2 on the day.
-    - https://aa.com.tr/en/economy/us-stocks-close-mixed-as-nasdaq-rises-dow-slips-ahead-of-jobs-report/4147304
-    - https://www.usnews.com/news/world (Reuters, 3 Dec)
+26. **Oil falls** - Brent crude futures settle $2.39, or 2.5%, lower at $92.94 a barrel (WTI -3% at $84.36) on oversupply worries despite the Hormuz tanker attacks.
+    - https://www.wam.ae/en/article/17k3in1-oil-prices-fall-brent-settles-9294-per-barrel
+    - https://sharjah24.ae/en/Articles/2026/12/04/a3
+    - https://news.sbs.co.kr/english/article.do?news_id=N1008877160
+    (Gold was dropped from the panel: same-day sources disagree on its level and gain, $3,640-3,763 and +2.1% to +2.6%.)
 27. **Cybersecurity stocks rally** after the encryption warning, while bitcoin-linked shares fall.
     - https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026
     - https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/
